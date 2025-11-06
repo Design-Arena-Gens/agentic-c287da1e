@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 255 255 255;
+  --foreground: 17 24 39;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--foreground));
+  background: rgb(var(--background));
+}
+
+/* Typography */
+.h1 { @apply text-3xl md:text-4xl font-bold tracking-tight; }
+.h2 { @apply text-2xl md:text-3xl font-semibold tracking-tight; }
+.muted { @apply text-sm text-gray-500; }
+
+/* Buttons */
+.btn { @apply inline-flex items-center justify-center rounded-md font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none; }
+.btn-primary { @apply btn bg-dha-primary text-white hover:bg-blue-600 focus:ring-blue-500; }
+.btn-danger { @apply btn bg-dha-accent text-white hover:bg-red-600 focus:ring-red-500; }
+.btn-outline { @apply btn border border-gray-300 hover:bg-gray-50; }
+
+/* Cards */
+.card { @apply rounded-xl border border-gray-200 bg-white p-4 shadow-sm; }
